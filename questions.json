@@ -1,0 +1,35 @@
+{
+  "heading": "G10How to write a News Article(Writing)",
+  "topics": [
+    {
+      "heading": "How to write a News Article (Writing)",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": "Create a sentence with the word “Schismatic”, meaning - Causing or relating to division, especially within a group or church; someone who promotes a split.",
+          "text_area": "",
+          "answer": ["The council feared that his schismatic teachings would fracture the unity of the church."]
+        },
+        {
+          "questionNo": 2,
+          "question": "Create a sentence with the word “Circumspectly”, meaning - Acting with caution, careful consideration, and prudence.",
+          "text_area": "",
+          "answer": ["She acted circumspectly, weighing every consequence before signing the agreement."]
+        },
+        {
+          "questionNo": 3,
+          "question": "Create a sentence with the word “Amalgamation”, meaning - The process of combining or uniting multiple things into one.",
+          "text_area": "",
+          "answer": ["The new nation was formed through the amalgamation of diverse cultures and traditions."]
+        },
+        {
+          "questionNo": 4,
+          "question": "<b>Write a 4-paragraph news article about the recently launched new after-school sports programme offering football, basketball, and swimming, open to all year groups, with trials beginning next month.</b><br><br>Your article must have:<ul><li>A compelling headline capturing the key highlight</li><li>A byline with your name</li><li>Exactly 4 paragraphs:</li><ul><li>Introduction: 50–60 words</li><li>2 Body Paragraphs: 80–100 words each</li><li>Conclusion: 50–60 words</li></ul><li>Total: 260 –320 words</li></ul>",
+
+          "text_area": "",
+          "answer": [""]
+        }
+      ]
+    }
+  ]
+}
